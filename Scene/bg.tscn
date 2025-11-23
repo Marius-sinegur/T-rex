@@ -1,0 +1,54 @@
+[gd_scene load_steps=6 format=3 uid="uid://dymamdbfy4nqu"]
+
+[ext_resource type="Texture2D" uid="uid://cll73wvksu8dx" path="res://assets/parallax background/plx-1.png" id="1_4dk3a"]
+[ext_resource type="Texture2D" uid="uid://f4qvlro5dgug" path="res://assets/parallax background/plx-2.png" id="2_n8nko"]
+[ext_resource type="Texture2D" uid="uid://di6vm2m3tr2ii" path="res://assets/parallax background/plx-3.png" id="3_86bnu"]
+[ext_resource type="Texture2D" uid="uid://ch10i1c3x28a7" path="res://assets/parallax background/plx-4.png" id="4_mnkvw"]
+[ext_resource type="Texture2D" uid="uid://qu7r2bgb8gjo" path="res://assets/parallax background/plx-5.png" id="5_1r653"]
+
+[node name="BG" type="ParallaxBackground"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(2.9921875, 2.9675925)
+texture = ExtResource("1_4dk3a")
+centered = false
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.6, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer"]
+position = Vector2(0, -2)
+scale = Vector2(2.9973958, 2.9907408)
+texture = ExtResource("2_n8nko")
+centered = false
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.7, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer2"]
+position = Vector2(0, -2)
+scale = Vector2(2.9973958, 2.9907408)
+texture = ExtResource("3_86bnu")
+centered = false
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.8, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer3"]
+position = Vector2(0, -2)
+scale = Vector2(2.9973958, 2.9907408)
+texture = ExtResource("4_mnkvw")
+centered = false
+
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="."]
+motion_scale = Vector2(0.9, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer4"]
+position = Vector2(0, -2)
+scale = Vector2(2.9973958, 2.9907408)
+texture = ExtResource("5_1r653")
+centered = false
