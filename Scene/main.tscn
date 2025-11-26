@@ -1,10 +1,11 @@
-[gd_scene load_steps=6 format=3 uid="uid://eah4l2vnfkj8"]
+[gd_scene load_steps=7 format=3 uid="uid://eah4l2vnfkj8"]
 
 [ext_resource type="Script" uid="uid://cwk3altflklx" path="res://Scene/main.gd" id="1_3amdw"]
 [ext_resource type="PackedScene" uid="uid://dymamdbfy4nqu" path="res://Scene/bg.tscn" id="1_r34rm"]
 [ext_resource type="PackedScene" uid="uid://b210q3cben3rs" path="res://Scene/ground.tscn" id="2_2wwxx"]
 [ext_resource type="PackedScene" uid="uid://cm8o4yj45kago" path="res://Scene/dino.tscn" id="3_3amdw"]
 [ext_resource type="PackedScene" uid="uid://7o72pt558kic" path="res://Scene/hud.tscn" id="5_3amdw"]
+[ext_resource type="PackedScene" uid="uid://k3j81148puek" path="res://Scene/game_over.tscn" id="6_1xcnr"]
 
 [node name="Main" type="Node"]
 script = ExtResource("1_3amdw")
@@ -19,3 +20,6 @@ script = ExtResource("1_3amdw")
 position = Vector2(576, 324)
 
 [node name="HUD" parent="." instance=ExtResource("5_3amdw")]
+
+[node name="GameOver" parent="." instance=ExtResource("6_1xcnr")]
+process_mode = 2

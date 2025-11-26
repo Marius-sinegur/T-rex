@@ -1,0 +1,97 @@
+[gd_scene load_steps=11 format=3 uid="uid://cpi62wi6muwq6"]
+
+[ext_resource type="Script" uid="uid://c580mhxa6mf8" path="res://main_menu.gd" id="1_kqsxi"]
+[ext_resource type="Texture2D" uid="uid://bboq7lnrrtuk1" path="res://assets/parallax background/60b3bf4335bd4d418ad049153b6dea16.jpg" id="2_pvidh"]
+[ext_resource type="FontFile" uid="uid://b2qwl0igutkc4" path="res://assets/Retro Gaming.ttf" id="3_hptlk"]
+[ext_resource type="Texture2D" uid="uid://tn7irx0xpgyw" path="res://assets/sheets/mort.png" id="4_oqads"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s2f1d"]
+bg_color = Color(0, 0.67058825, 0.75686276, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ejkra"]
+bg_color = Color(0, 0.6251583, 0.99752885, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yok32"]
+bg_color = Color(4.428029e-06, 0.65957344, 0.8470685, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_klvvj"]
+bg_color = Color(7.70092e-07, 0.6772523, 0.7484373, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_47k5r"]
+bg_color = Color(0, 0.6666667, 0.80784315, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hag5k"]
+bg_color = Color(5.968213e-06, 0.650986, 0.8888397, 1)
+
+[node name="Main_Menu" type="Control"]
+layout_mode = 3
+anchor_right = 0.017
+anchor_bottom = 0.062000003
+offset_right = 20.415998
+offset_bottom = -0.1760025
+script = ExtResource("1_kqsxi")
+
+[node name="JungleBackground" type="Sprite2D" parent="."]
+scale = Vector2(1.5652173, 1.4086956)
+texture = ExtResource("2_pvidh")
+centered = false
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 8.725
+anchor_top = 10.425
+anchor_right = 19.95
+anchor_bottom = 13.175
+offset_top = -19.0
+offset_right = 4.0
+offset_bottom = 43.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="Button" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("3_hptlk")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_s2f1d")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ejkra")
+theme_override_styles/hover = SubResource("StyleBoxFlat_yok32")
+text = "Start game"
+
+[node name="Button2" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("3_hptlk")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_klvvj")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_47k5r")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hag5k")
+text = "Quit"
+
+[node name="T-rex" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(559, 145)
+scale = Vector2(-12.08643, 12.30269)
+texture = ExtResource("4_oqads")
+
+[node name="T-rexWorldLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 14.462001
+anchor_top = 7.2250004
+anchor_right = 14.462001
+anchor_bottom = 7.2250004
+offset_left = -312.48004
+offset_top = -51.0
+offset_right = 312.51996
+offset_bottom = 51.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_hptlk")
+theme_override_font_sizes/font_size = 80
+text = "T-REX WORLD"
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button2" to="." method="_on_exit_pressed"]

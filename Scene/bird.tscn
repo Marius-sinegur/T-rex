@@ -1,6 +1,7 @@
-[gd_scene load_steps=17 format=3 uid="uid://4v5dcdndlpeo"]
+[gd_scene load_steps=18 format=3 uid="uid://4v5dcdndlpeo"]
 
 [ext_resource type="Texture2D" uid="uid://uj5eie8jt0ft" path="res://assets/bird flaying/1.png" id="1_jydsq"]
+[ext_resource type="Script" uid="uid://bpo3flk5vxn1x" path="res://Scene/bird.gd" id="1_v0eug"]
 [ext_resource type="Texture2D" uid="uid://cxdh70eaxb1su" path="res://assets/bird flaying/2.png" id="2_v0eug"]
 [ext_resource type="Texture2D" uid="uid://clkmv8t77ji3k" path="res://assets/bird flaying/3.png" id="3_bexyi"]
 [ext_resource type="Texture2D" uid="uid://ddlerl5r5pqii" path="res://assets/bird flaying/4.png" id="4_e6qw7"]
@@ -69,6 +70,7 @@ animations = [{
 size = Vector2(146, 96)
 
 [node name="Bird" type="Area2D"]
+script = ExtResource("1_v0eug")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 scale = Vector2(4, 4)

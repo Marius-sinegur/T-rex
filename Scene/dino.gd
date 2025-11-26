@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 const GRAVITY : int = 4200
-const JUMP_SPEED : int = -1800
+const JUMP_SPEED : int = -1500
 
 @onready var anim = $AnimatedSprite2D
 
