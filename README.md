@@ -26,6 +26,7 @@ Mecanică fluidă de săritură și coliziuni
 
 
  Structura jocului
+ 
 ✔ Main Menu — Start Game, Quit
 
 ✔ Scene de joc — DINO, obstacole, teren, HUD
