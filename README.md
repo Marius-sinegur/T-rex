@@ -1,16 +1,41 @@
-Un mic joc 2D creat în Godot Engine 4, inspirat de celebrul T-Rex Chrome Game, dar cu propria tematică, grafică și mecanici.
-Jucătorul controlează un dinozaur care trebuie să evite obstacole precum:bușteni, pietre, buturugi păsări zburătoare
-Scorul crește pe măsură ce alergi, iar viteza crește treptat.
-La coliziune apare un ecran de Game Over cu două opțiuni: Restart – începe jocul de la zero, Main Menu – întoarce-te la meniul principal
+T-Rex World este un joc 2D de tip endless-runner în care jucătorul controlează un dinozaur care aleargă printr-un deșert plin de obstacole.
+Scopul jocului este de a evita obstacolele, de a supraviețui cât mai mult și de a acumula cel mai mare scor posibil.
 
-Caracteristici
-1. Realizat în Godot 4
-2. Obstacole generate aleatoriu
-3. Creșterea vitezei în funcție de scor
-4. Sistem de high score
-5. Meniu principal + Game Over UI
-6. Stil pixel-art
-7. Optimizat pentru rezoluții diferite (fullscreen suportat)
+Jocul este proiectat pentru a funcționa ca aplicație desktop, cu o interfață simplă, clară și optimizată pentru fullscreen.
+Gameplay-ul devine din ce în ce mai rapid pe măsură ce scorul crește, oferind un grad de dificultate progresiv asemănător cu jocul original din Chrome.
+
+ Funcționalități implementate
+Generare aleatorie de obstacole
+Viteză dinamică ce crește la anumite niveluri de scor
+Sistem de scor și high score
+Sistem de Game Over + buton pentru restart
+Meniu principal complet funcțional
+Sistem de pause
+Compatibilitate Fullscreen
+Grafici simple și clare
+Mecanică fluidă de săritură și coliziuni
+
+ Structura jocului
+✔ Main Menu — Start Game, Quit
+✔ Scene de joc — DINO, obstacole, teren, HUD
+✔ Game Over — Afișare scor, restart
+✔ Sistem de spawn pentru obstacole — Stump, Rock, Barrel + Bird
+✔ Camera 2D dinamică ce urmărește jucătorul
+✔ Scripturi GDScript pentru logică, spawn, coliziuni, scor
+
+ Tehnologii utilizate
+Godot Engine 4.x
+Pentru dezvoltarea scenelelor, animații, coliziuni, UI și export.
+GDScript
+Limbajul de scripting al Godot folosit pentru:
+ control player,
+ spawn obstacole,
+ HUD,
+ Game Over,
+ scor, viteză,
+ meniuri.   
+Git & GitHub
+Folosite pentru versionare, backup și publicarea proiectului.
 
 🦖 Poveste
 Dinozaurul tău aleargă printr-o pădure misterioasă, plină de obstacole ascunse.
